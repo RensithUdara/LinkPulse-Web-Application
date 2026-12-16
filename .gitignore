@@ -9,6 +9,4 @@ frontend/dist/
 *.exe
 *.test
 .env.example
-.env
-.env.local
-.env.production
+config.bat
